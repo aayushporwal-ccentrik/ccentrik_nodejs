@@ -1,0 +1,24 @@
+{
+  "name": "nodejs-express-project",
+  "version": "1.0.0",
+  "description": "A simple node js Express Rest API",
+  "main": "server.js",
+  "type" : "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aayushporwal-ccentrik/ccentrik_nodejs.git"
+  },
+  "author": "Aayush Porwal",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/aayushporwal-ccentrik/ccentrik_nodejs/issues"
+  },
+  "homepage": "https://github.com/aayushporwal-ccentrik/ccentrik_nodejs#readme",
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
